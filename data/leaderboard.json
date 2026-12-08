@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T12:04:50+08:00",
+    "generated_at": "2026-12-09T00:21:43+08:00",
     "version": "v2",
-    "day_key": "2026-12-08",
+    "day_key": "2026-12-09",
     "hourly_target_qualified": 10,
     "scanned_this_run": 43,
     "qualified_this_run": 10,
@@ -52,8 +52,8 @@
       {
         "rank": 2,
         "score": 75.0,
-        "trend": "up",
-        "delta_rank_24h": 1,
+        "trend": "flat",
+        "delta_rank_24h": 0,
         "skill": {
           "id": "slug_revenue-operations",
           "slug": "revenue-operations",
@@ -85,8 +85,8 @@
       {
         "rank": 3,
         "score": 70.1,
-        "trend": "up",
-        "delta_rank_24h": 3,
+        "trend": "flat",
+        "delta_rank_24h": 0,
         "skill": {
           "id": "slug_recruiting",
           "slug": "recruiting",
@@ -116,8 +116,8 @@
       {
         "rank": 4,
         "score": 69.2,
-        "trend": "up",
-        "delta_rank_24h": 4,
+        "trend": "flat",
+        "delta_rank_24h": 0,
         "skill": {
           "id": "slug_content-creator-cn",
           "slug": "content-creator-cn",
@@ -149,8 +149,8 @@
       {
         "rank": 5,
         "score": 68.7,
-        "trend": "up",
-        "delta_rank_24h": 4,
+        "trend": "flat",
+        "delta_rank_24h": 0,
         "skill": {
           "id": "slug_agentic-workflow-automation",
           "slug": "agentic-workflow-automation",
@@ -182,8 +182,8 @@
       {
         "rank": 6,
         "score": 65.8,
-        "trend": "up",
-        "delta_rank_24h": 4,
+        "trend": "flat",
+        "delta_rank_24h": 0,
         "skill": {
           "id": "slug_social-media-lead-generation",
           "slug": "social-media-lead-generation",
@@ -214,7 +214,7 @@
       {
         "rank": 7,
         "score": 65.7,
-        "trend": "new",
+        "trend": "flat",
         "delta_rank_24h": 0,
         "skill": {
           "id": "ch_ai_data",
@@ -246,7 +246,7 @@
       {
         "rank": 8,
         "score": 63.2,
-        "trend": "new",
+        "trend": "flat",
         "delta_rank_24h": 0,
         "skill": {
           "id": "slug_afrexai-lead-hunter",
@@ -279,7 +279,7 @@
       {
         "rank": 9,
         "score": 63.0,
-        "trend": "new",
+        "trend": "flat",
         "delta_rank_24h": 0,
         "skill": {
           "id": "slug_oee-crm-intelligence",
@@ -311,7 +311,7 @@
       {
         "rank": 10,
         "score": 55.2,
-        "trend": "new",
+        "trend": "flat",
         "delta_rank_24h": 0,
         "skill": {
           "id": "slug_crm",
